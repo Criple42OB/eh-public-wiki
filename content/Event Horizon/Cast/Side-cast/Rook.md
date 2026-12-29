@@ -14,8 +14,7 @@ An ambitious UCG officer, Rook commands the 331st ODST Detachment, a unit raised
   - Maintains the armor carefully, treating its visible colors as a point of pride for the 331st.
 
 **Primary Weapons:**
-- Exteria assault rifle, configured for Mid-range effectiveness.
-- Combat knife for emergencies and utility.
+- Experimental Exteria MA37 Assault Rifle
 
 **Sidearm:**
 - Exteria J17 Pistol

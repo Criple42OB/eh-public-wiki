@@ -1,49 +1,29 @@
-**[REDACTED] "Malice": Male Human(?), 39, Operative - Master Sergeant**
+**[REDACTED] "Malice": Male Human(?), 39, Special operative - Master Sergeant**
 
-Identity classified. Records sealed. Known only by callsign "Malice," this operative is the epitome of disciplined lethality. Recruited into the UCG's elite 55th SAS regiment from the streets of London, he climbed ranks through unnaturally sharp combat instincts and an almost prescient understanding of tactical situations during Intergalactic War One. Relocated to Fleet Admiral Niko's command following his exceptional performance, Malice quickly became the nucleus of an elite task force. Now he commands Red Sun, an operationally cohesive unit of perfectly synchronized soldiers who move as a single organism.
+Identity classified. Records sealed. Known only by callsign "Malice," this operative is the epitome of a ghost. Recruited into the UCG's elite 55th SAS regiment from the streets of London, he climbed ranks through unnaturally sharp combat instincts and a keen eye for strategy during Intergalactic War One. Relocated to Fleet Admiral Niko's command following his exceptional performance, Malice quickly became the leader of an elite task force. Red Sun, an operationally perfect unit comprised of perfectly synchronized soldiers who move as a single entity.
 
-Malice is never seen without his balaclava, a deliberate erasure of identity, a visual statement that the man wearing it is nothing but purpose and execution. Those who've served under him speak of a commanding presence that requires no raised voice, no gestures; a simple look communicates entire operational parameters. His mask has become legend among UCG special operations: when Red Sun appears, objectives are achieved with surgical precision.
+Malice is never seen without his balaclava, a deliberate erasure of identity. His face is blacked out in every dossier and picture.
 
 Filthy rich seemingly, Making more than superiors in many cases. A figure he can not mention. Lives in a beautiful mansion on a hill in Finland overlooking a nearby city. Owns his own private "escalade" of starships. Owns the fucking Holy Sceptre he got off Gabriel?!?! Countless weapons caches around his house.
 
 Before the freedom movements, He commanded the 32nd Special Operations Task Force designation "Red-Sun". However, Due to his suspected (and legitimate) connection to Ernesto, His squadmates (including his Brother) were found dead in the Vail correctional facility. Only 9 bodies were found however, the other 2 in hiding.
 
 **Background:**
-- Origin and early history classified/redacted
+- Origin and early history erased.
 - Recruited from New London to 55th SAS regiment (stationed in Old Hampshire)
-- Demonstrated exceptional combat capability during Intergalactic War One (IWI)
-- Rapidly advanced through ranks due to tactical excellence
+- Demonstrated exceptional combat capability during IWI
 - Transferred to Admiral Niko's 3rd Capital Fleet following distinguished service record
 - Established and commanded Red Sun task force
-- Currently aboard the Guardian of Angels
-- Attached to Epsilon Star awaiting further assignment. 
-
-**Position:**
-- Master Sergeant and Ex-Task Force Commander
-- Ex-Commander of Red Sun operational unit
-- Elite special operations specialist
+- Member of Redshift unit, though typically attached to Alpha for operations.
 
 **Armor:**
 - Custom ODST Battle Armor (black with grey accents)
 - Deliberately unmarked, no insignia, no identification markers
 
-**Signature Feature:**
-- Plain black tactical balaclava (never removed in operational or official capacity)
-- Functions as both tactical gear and identity erasure
-- Has become symbol of Red Sun operations and Malice's presence
-
 **Weapons:**
-- Primary: Custom-built assault rifle (military designation unknown/classified)
-- Secondary: Tactical submachine gun (secondary engagement platform)
+- Primary: Custom-built assault rifle not matching any records or known platform (military designation unknown/classified)
+- Secondary: Exteria H-20 SMG (secondary engagement platform)
 - Sidearm: High-capacity J17 (suppressed for stealth operations)
-- Equipment: Flash bangs, smoke grenades, tactical equipment standardized across Red Sun
-
-**Red Sun Operational Doctrine:**
-- Complete uniformity of equipment, armament, and tactical approach
-- No individuality in field operations, unit acts as single consciousness
-- Synchronized movement and response (visual indication of discipline and organization)
-- Universal standardization shows Malice's absolute command authority
-- Operations characterized by surgical precision and zero collateral damage
 
 **Operational Record:**
 - Decorated multiple times for valor in IWI engagements

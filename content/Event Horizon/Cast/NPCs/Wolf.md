@@ -1,11 +1,12 @@
-**David "Wolf" Harris: Male Human, 49, Combat Mechanic - Vice Admiral of the GOA - K9 handler**
+**David "Wolf" Harris: Male Human, 49, Vice Admiral of the GOA - K9 handler**
 
-A weathered veteran of the UCG starship navy dating back to 2044, Wolf has spent his career keeping machines running under fire. His stoic demeanor masks a dark past of the first war. A lone operative who operates by his own code. Forced his way into Fletch's squad, he became the mechanical backbone of the operation, capable of maintaining armor and weaponry in the most dire circumstances. Despite his serious and reserved nature, Wolf has proven himself indispensable to the squad, his engineering expertise often the difference between life and death in the field. He carries himself with the bearing of a man who has seen too much to be surprised by anything.
+A weathered veteran from the UCG starship navy dating from 2044-2069. Wolf joined at 24 after his wife, a secretary for elite UCG brass was caught in the midst of a necormorph incursion. His stoic demeanor in the heat of battle comes from this lost, and the dark experiences from IWI.
+He himself operated on his own accord after foul leadership in one of his first squads got 2 men killed, whom were freshly 18. 
+Wolf gained a place outside combat aswell, working as an inventory agent for multiple starships. Servicing and distributing arms/armor.
+He first heard of Fletch's experiences after the loss of Aser Prime. In 2065 he left the squad he commanded, opting to join Fletch's up coming squad "Epsilon Star" and quickly gaining her respect/admiration.
+Wolf has proven to be indispensable to any squad he is apart of, serving his squad more than a banner.
+Along with all of this, he has proven to be a bit of an engineer. Designing and making his own primary weapon, and combat frame (mostly) by himself.
 
-**Background:**
-- Veteran of UCG starship navy since 2044, One of the oldest veterans still in service.
-- Decorated for valor under fire during multiple engagements
-- Primary role: maintaining and repairing squad equipment in combat zones, however commonly takes some leadership duties.
 
 **Armor:**
 - "Ironside" Custom Combat Frame (self-designed and rebuilt over 20+ years of service)
