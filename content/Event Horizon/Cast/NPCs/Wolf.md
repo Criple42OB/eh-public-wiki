@@ -1,4 +1,4 @@
-**David "Wolf" Harris: Male Human, 49, Vice Admiral of the GOA - K9 handler**
+**David "Wolf" Harris: Male Human, 50, Vice Admiral of the GOA - K9 handler**
 
 A weathered veteran from the UCG starship navy dating from 2044-2069. Wolf joined at 24 after his wife, a secretary for elite UCG brass was caught in the midst of a necormorph incursion. His stoic demeanor in the heat of battle comes from this lost, and the dark experiences from IWI.
 He himself operated on his own accord after foul leadership in one of his first squads got 2 men killed, whom were freshly 18. 
