@@ -9,10 +9,10 @@ During the battle, An ancient demon capable of immense powers pushed through the
 Valerius Aegis witnessed this from the skies as he flew away.
 
 **Armor:**
-- Archangel infused Promesteel (alloyed) armor
+- Archangel Infused Promesteel (alloyed) armor
 
 **Weapons:**
-- Archangel infused Claymore of Righteousness 
+- Archangel Infused Claymore of Righteousness 
 
 **Equipment:**
 - Shield of Righteousness (A shield made completely of holy light power, capable of stopping attacks)
